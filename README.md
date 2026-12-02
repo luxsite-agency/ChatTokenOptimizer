@@ -14,6 +14,8 @@
   no network, no copies of your transcripts. Every rule is enforced by a hook, not suggested in a prompt.
 </p>
 
+<p align="center"><b>Українською:</b> <a href="docs/uk/token-economy.md">як економно працювати з Claude Code — інструкція для команди</a></p>
+
 <p align="center">
   <img src="docs/assets/overview.svg" width="100%" alt="One Claude Code session on a timeline: at session start the kit checks the economy settings and injects verified project facts; when the agent reads a file over 100 KB without an offset the read guard denies it and asks for Grep plus a slice; when the same tool call or the same error repeats three times the loop guard nudges the agent once to change approach; at the end of the task the wrap-up skill writes facts, gotchas, solutions and the person's feedback for the next session. Below: the tool-usage report across sessions, and what the kit never does.">
 </p>
